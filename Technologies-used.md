@@ -1,0 +1,1 @@
+### Just some information about Blockly, Docker, GH Actions, NodeJS, yarn, ESLint, Prettier, Webpack, Babel
