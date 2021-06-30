@@ -2,7 +2,7 @@
 * `python3`
   * on windows recommended via Microsoft Store, so python3 command is already registered
 * `nodejs` with `npm`
-  * on linux recommended to install it [without root (using option 3 - nvm)](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04)
+  * on linux recommended to install it [without root using nvm](https://github.com/nvm-sh/nvm)
   * on windows one should use [nvm](https://github.com/coreybutler/nvm-windows)
 * `git`
 * A IDE such as [VSCode](https://code.visualstudio.com/) or [WebStorm](https://www.jetbrains.com/webstorm/)
